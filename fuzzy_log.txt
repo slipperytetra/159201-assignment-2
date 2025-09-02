@@ -1,0 +1,102 @@
+Input: 13.241 0.00149027 
+Membership value for Input 0 F-Set 0: 0
+Membership value for Input 1 F-Set 0: 0
+m_values for Rule 0: 0 0 Membership value for Input 0 F-Set 0: 0
+Membership value for Input 1 F-Set 1: 0
+m_values for Rule 1: 0 0 Membership value for Input 0 F-Set 0: 0
+Membership value for Input 1 F-Set 2: 1
+m_values for Rule 2: 0 1 Membership value for Input 0 F-Set 0: 0
+Membership value for Input 1 F-Set 3: 0
+m_values for Rule 3: 0 0 Membership value for Input 0 F-Set 0: 0
+Membership value for Input 1 F-Set 4: 0
+m_values for Rule 4: 0 0 Membership value for Input 0 F-Set 1: 0
+Membership value for Input 1 F-Set 0: 0
+m_values for Rule 5: 0 0 Membership value for Input 0 F-Set 1: 0
+Membership value for Input 1 F-Set 1: 0
+m_values for Rule 6: 0 0 Membership value for Input 0 F-Set 1: 0
+Membership value for Input 1 F-Set 2: 1
+m_values for Rule 7: 0 1 Membership value for Input 0 F-Set 1: 0
+Membership value for Input 1 F-Set 3: 0
+m_values for Rule 8: 0 0 Membership value for Input 0 F-Set 1: 0
+Membership value for Input 1 F-Set 4: 0
+m_values for Rule 9: 0 0 Membership value for Input 0 F-Set 2: 0
+Membership value for Input 1 F-Set 0: 0
+m_values for Rule 10: 0 0 Membership value for Input 0 F-Set 2: 0
+Membership value for Input 1 F-Set 1: 0
+m_values for Rule 11: 0 0 Membership value for Input 0 F-Set 2: 0
+Membership value for Input 1 F-Set 2: 1
+m_values for Rule 12: 0 1 Membership value for Input 0 F-Set 2: 0
+Membership value for Input 1 F-Set 3: 0
+m_values for Rule 13: 0 0 Membership value for Input 0 F-Set 2: 0
+Membership value for Input 1 F-Set 4: 0
+m_values for Rule 14: 0 0 Membership value for Input 0 F-Set 3: 1
+Membership value for Input 1 F-Set 0: 0
+m_values for Rule 15: 1 0 Membership value for Input 0 F-Set 3: 1
+Membership value for Input 1 F-Set 1: 0
+m_values for Rule 16: 1 0 Membership value for Input 0 F-Set 3: 1
+Membership value for Input 1 F-Set 2: 1
+m_values for Rule 17: 1 1 Membership value for Input 0 F-Set 3: 1
+Membership value for Input 1 F-Set 3: 0
+m_values for Rule 18: 1 0 Membership value for Input 0 F-Set 3: 1
+Membership value for Input 1 F-Set 4: 0
+m_values for Rule 19: 1 0 Membership value for Input 0 F-Set 4: 1
+Membership value for Input 1 F-Set 0: 0
+m_values for Rule 20: 1 0 Membership value for Input 0 F-Set 4: 1
+Membership value for Input 1 F-Set 1: 0
+m_values for Rule 21: 1 0 Membership value for Input 0 F-Set 4: 1
+Membership value for Input 1 F-Set 2: 1
+m_values for Rule 22: 1 1 Membership value for Input 0 F-Set 4: 1
+Membership value for Input 1 F-Set 3: 0
+m_values for Rule 23: 1 0 Membership value for Input 0 F-Set 4: 1
+Membership value for Input 1 F-Set 4: 0
+m_values for Rule 24: 1 0 Membership value for Input 2 F-Set 0: 0
+Membership value for Input 3 F-Set 0: 0
+m_values for Rule 25: 0 0 Membership value for Input 2 F-Set 0: 0
+Membership value for Input 3 F-Set 1: 0
+m_values for Rule 26: 0 0 Membership value for Input 2 F-Set 0: 0
+Membership value for Input 3 F-Set 2: 1
+m_values for Rule 27: 0 1 Membership value for Input 2 F-Set 0: 0
+Membership value for Input 3 F-Set 3: 0
+m_values for Rule 28: 0 0 Membership value for Input 2 F-Set 0: 0
+Membership value for Input 3 F-Set 4: 0
+m_values for Rule 29: 0 0 Membership value for Input 2 F-Set 1: 0
+Membership value for Input 3 F-Set 0: 0
+m_values for Rule 30: 0 0 Membership value for Input 2 F-Set 1: 0
+Membership value for Input 3 F-Set 1: 0
+m_values for Rule 31: 0 0 Membership value for Input 2 F-Set 1: 0
+Membership value for Input 3 F-Set 2: 1
+m_values for Rule 32: 0 1 Membership value for Input 2 F-Set 1: 0
+Membership value for Input 3 F-Set 3: 0
+m_values for Rule 33: 0 0 Membership value for Input 2 F-Set 1: 0
+Membership value for Input 3 F-Set 4: 0
+m_values for Rule 34: 0 0 Membership value for Input 2 F-Set 2: 0.999999
+Membership value for Input 3 F-Set 0: 0
+m_values for Rule 35: 0.999999 0 Membership value for Input 2 F-Set 2: 0.999999
+Membership value for Input 3 F-Set 1: 0
+m_values for Rule 36: 0.999999 0 Membership value for Input 2 F-Set 2: 0.999999
+Membership value for Input 3 F-Set 2: 1
+m_values for Rule 37: 0.999999 1 Membership value for Input 2 F-Set 2: 0.999999
+Membership value for Input 3 F-Set 3: 0
+m_values for Rule 38: 0.999999 0 Membership value for Input 2 F-Set 2: 0.999999
+Membership value for Input 3 F-Set 4: 0
+m_values for Rule 39: 0.999999 0 Membership value for Input 2 F-Set 3: 0
+Membership value for Input 3 F-Set 0: 0
+m_values for Rule 40: 0 0 Membership value for Input 2 F-Set 3: 0
+Membership value for Input 3 F-Set 1: 0
+m_values for Rule 41: 0 0 Membership value for Input 2 F-Set 3: 0
+Membership value for Input 3 F-Set 2: 1
+m_values for Rule 42: 0 1 Membership value for Input 2 F-Set 3: 0
+Membership value for Input 3 F-Set 3: 0
+m_values for Rule 43: 0 0 Membership value for Input 2 F-Set 3: 0
+Membership value for Input 3 F-Set 4: 0
+m_values for Rule 44: 0 0 Membership value for Input 2 F-Set 4: 0
+Membership value for Input 3 F-Set 0: 0
+m_values for Rule 45: 0 0 Membership value for Input 2 F-Set 4: 0
+Membership value for Input 3 F-Set 1: 0
+m_values for Rule 46: 0 0 Membership value for Input 2 F-Set 4: 0
+Membership value for Input 3 F-Set 2: 1
+m_values for Rule 47: 0 1 Membership value for Input 2 F-Set 4: 0
+Membership value for Input 3 F-Set 3: 0
+m_values for Rule 48: 0 0 Membership value for Input 2 F-Set 4: 0
+Membership value for Input 3 F-Set 4: 0
+m_values for Rule 49: 0 0 
